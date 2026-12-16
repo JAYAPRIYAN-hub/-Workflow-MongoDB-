@@ -1,0 +1,61 @@
+product_id,category,brand,material,color,size,price,features
+P001,Electronics,Samsung,Plastic,Black,128GB,15999,AMOLED display; 5000mAh battery
+P002,Electronics,Apple,Aluminium,Silver,256GB,79900,Retina display; A-series chip
+P003,Electronics,Sony,Plastic,Black,1TB,54999,Noise cancellation; Bluetooth
+P004,Electronics,Dell,Aluminium,Grey,16GB RAM,62999,Backlit keyboard; SSD storage
+P005,Electronics,HP,Plastic,Silver,8GB RAM,45999,Full HD display; SSD storage
+P006,Electronics,Lenovo,Plastic,Blue,16GB RAM,57999,IPS display; lightweight design
+P007,Electronics,Boat,Plastic,Black,Standard,1999,Wireless connectivity; built-in microphone
+P008,Electronics,JBL,Plastic,Blue,Standard,3499,Portable design; deep bass
+P009,Electronics,Canon,Plastic,Black,24MP,42999,Optical zoom; image stabilisation
+P010,Electronics,Logitech,Plastic,White,Standard,1299,Wireless connection; ergonomic design
+P011,Clothing,Nike,Cotton,Black,M,1999,Round neck; regular fit
+P012,Clothing,Adidas,Cotton,Blue,L,2499,Soft fabric; printed design
+P013,Clothing,Puma,Polyester,Red,M,1799,Moisture control; lightweight fabric
+P014,Clothing,Levis,Denim,Blue,32,2999,Button closure; slim fit
+P015,Clothing,Allen Solly,Cotton,White,L,1899,Formal design; full sleeves
+P016,Clothing,Peter England,Cotton,Grey,M,1599,Collar neck; regular fit
+P017,Clothing,Roadster,Denim,Black,30,2199,Five pockets; casual style
+P018,Clothing,H&M,Linen,Beige,L,2299,Breathable fabric; relaxed fit
+P019,Clothing,Zara,Cotton,Green,M,2799,Button front; modern design
+P020,Clothing,Van Heusen,Cotton,Navy,XL,2599,Slim fit; formal style
+P021,Footwear,Nike,Mesh,White,UK 8,4999,Cushioned sole; lace-up closure
+P022,Footwear,Adidas,Mesh,Black,UK 9,4599,Rubber outsole; running design
+P023,Footwear,Puma,Synthetic,Red,UK 7,3299,Lightweight construction; flexible sole
+P024,Footwear,Reebok,Mesh,Grey,UK 8,3799,Breathable upper; cushioned footbed
+P025,Footwear,Bata,Leather,Brown,UK 9,2499,Slip-on style; durable sole
+P026,Footwear,Skechers,Mesh,Blue,UK 8,5999,Memory foam; flexible outsole
+P027,Footwear,Campus,Synthetic,Black,UK 7,1499,Lightweight sole; lace-up design
+P028,Footwear,Woodland,Leather,Tan,UK 10,4299,Rugged outsole; lace-up closure
+P029,Footwear,Crocs,EVA,Green,UK 8,2999,Ventilation holes; slip-on design
+P030,Footwear,Red Tape,Synthetic,White,UK 9,2799,Padded collar; rubber sole
+P031,Home Appliances,LG,Steel,Silver,260L,28999,Frost-free cooling; multiple shelves
+P032,Home Appliances,Samsung,Steel,Black,253L,31999,Digital inverter; frost-free cooling
+P033,Home Appliances,Whirlpool,Plastic,White,7.5kg,18999,Multiple wash modes; digital display
+P034,Home Appliances,IFB,Steel,Silver,6.5kg,22999,Front loading; multiple wash programs
+P035,Home Appliances,Philips,Plastic,Black,4L,6999,Digital controls; adjustable temperature
+P036,Home Appliances,Prestige,Steel,Black,5L,4999,Stainless steel body; safety lock
+P037,Home Appliances,Bajaj,Plastic,White,2000W,2199,Adjustable thermostat; overheat protection
+P038,Home Appliances,Havells,Plastic,Blue,15L,8999,Temperature control; insulated tank
+P039,Home Appliances,Panasonic,Steel,Silver,25L,11999,Multiple cooking modes; digital timer
+P040,Home Appliances,Eureka Forbes,Plastic,White,7L,9999,Water filtration; storage tank
+P041,Furniture,IKEA,Wood,Brown,Standard,5999,Flat packed; storage shelf
+P042,Furniture,Godrej,Engineered Wood,White,3 Door,12999,Multiple shelves; hanging space
+P043,Furniture,Nilkamal,Plastic,Blue,Standard,899,Stackable design; lightweight
+P044,Furniture,Wakefit,Foam,Grey,Queen,11999,High density foam; removable cover
+P045,Furniture,Urban Ladder,Wood,Walnut,Standard,8999,Solid wood legs; smooth finish
+P046,Furniture,Durian,Wood,Brown,3 Seater,34999,Fabric upholstery; cushioned seating
+P047,Furniture,Home Centre,Metal,Black,Standard,2999,Powder coated frame; compact design
+P048,Furniture,Pepperfry,Engineered Wood,Oak,Standard,7499,Open storage; modern design
+P049,Furniture,Sleepyhead,Foam,Blue,Queen,13999,Foam construction; washable cover
+P050,Furniture,Zuari,Wood,Natural,Standard,4599,Study surface; storage drawer
+P051,Accessories,Fossil,Stainless Steel,Black,Standard,8999,Quartz movement; adjustable strap
+P052,Accessories,Casio,Resin,Black,Standard,2499,Digital display; water resistance
+P053,Accessories,Titan,Stainless Steel,Silver,Standard,3999,Analog display; metal strap
+P054,Accessories,Wildcraft,Polyester,Blue,30L,1999,Multiple compartments; padded straps
+P055,Accessories,American Tourister,Polyester,Red,55cm,3499,Wheeled design; zip closure
+P056,Accessories,Skybags,Polyester,Black,25L,1499,Laptop compartment; adjustable straps
+P057,Accessories,Ray-Ban,Plastic,Brown,Standard,6999,UV protection; full rim frame
+P058,Accessories,Fastrack,Silicone,Green,Standard,1799,Digital display; adjustable strap
+P059,Accessories,Lavie,Faux Leather,Pink,Standard,2299,Zip closure; inner compartments
+P060,Accessories,American Tourister,Polycarbonate,Navy,Cabin,4999,Hard shell; spinner wheels
